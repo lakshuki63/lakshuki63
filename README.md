@@ -223,4 +223,3 @@ https://www.instagram.com/anamikaaa_art
 
 </div>
 
-![Profile views](https://komarev.com/ghpvc/?username=lakshuki63&color=blueviolet&style=flat-square&label=PROFILE+VIEWS)
