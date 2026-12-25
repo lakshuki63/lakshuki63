@@ -204,11 +204,7 @@ You can find some of my artwork on Instagram:
 
 **lakshukihatwar@gmail.com**
 
-**LinkedIn:**  
-https://www.linkedin.com/in/lakshuki-hatwar-a80090324
 
- **Art Profile:**  
-https://www.instagram.com/anamikaaa_art
 
 <div align="center">
 
